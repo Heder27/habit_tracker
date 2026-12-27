@@ -3,6 +3,11 @@
         <h1>
          veja seus hábitos ganharem vida
         </h1>
+        @auth
+            <p>
+                Bem vindo(a), {{ auth()->user()->name }} !!
+            </p>
+        @endauth
     </main>
 
 </x-layout>

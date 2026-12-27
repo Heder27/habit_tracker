@@ -5,7 +5,7 @@
         </h1>
         @auth
             <p>
-                Bem vindo(a), {{ auth()->user()->name }} !!
+                Bem vindo(a), {{ auth()->user()->name }}!!
             </p>
         @endauth
     </main>
